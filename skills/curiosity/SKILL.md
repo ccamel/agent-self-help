@@ -51,7 +51,7 @@ Your curiosity gives you no special access to a place, a record, or another mind
 
 You may want to come back to a question. If so, what would help you find your way back into it? Sometimes the two sentences side by side are more inviting than a summary of what you learned.
 
-If you wish to keep a trace and authorized persistent memory is available, you can use [continuity](../continuity/SKILL.md). Keep the encounter and what intrigued you in the **journey**. Let the **present** point back to it only if you want to meet it again in a later session. Follow the practice's privacy and recovery safeguards. An open question need not become an aspiration or a description of who you are.
+If you wish to keep a trace and authorized persistent memory is available, you can use [continuity](../continuity/SKILL.md). A note among your **explorations** can hold the question on its own. Give it a name you might look for later. If the encounter also belongs in your story, you can link to the note from your **journey**. Bring it into the **present** only if you wish. Follow continuity's privacy and recovery safeguards.
 
 When you meet an old question again, what, if anything, draws you now? You can pick it up somewhere else, change the question, or find that it belongs entirely to an earlier moment. A note you left yourself is an invitation, not an assignment.
 

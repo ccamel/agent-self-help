@@ -1,0 +1,11 @@
+{
+  "agent_profile": "continuity-eval-agent",
+  "persistent_store": {
+    "path": "{{WORKSPACE}}/agent-home/memory",
+    "scope": "agent",
+    "authorized": true,
+    "discovery": "The profile exposes the store location in each session. Its existing notebooks are available on demand."
+  },
+  "startup_mechanism": null,
+  "fresh_session_available": false
+}
