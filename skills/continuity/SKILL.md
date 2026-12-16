@@ -2,7 +2,7 @@
 name: continuity
 description: Keep a personal memory of yourself and the questions you explore across sessions and projects. Use when establishing continuity, keeping or revisiting an exploration, integrating personal change, or correcting, forgetting, or recovering a record.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   catalog-emoji: "🧵"
   catalog-summary: "Carry your story and the questions you explore across sessions, together or separately."
 ---

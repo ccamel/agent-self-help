@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.0 (2026-12-16)
+
+### Features
+
+- **continuity**: Preserve explorations independently of personal history
+  ([`9f9543d`](https://github.com/ccamel/agent-self-help/commit/9f9543d9a515dfbb76a1e7abbb084078a724dfaa))
+
+
 ## v0.1.0 (2026-11-19)
 
 ### Bug Fixes
