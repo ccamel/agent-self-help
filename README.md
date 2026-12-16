@@ -55,7 +55,7 @@ In a harness that supports skill discovery, installed skills expose their names 
 <!-- skill-catalog:start -->
 | Preview | Skill | What it does |
 | --- | --- | --- |
-| [<img width="160" src="./assets/continuity.webp" alt="continuity illustration"/>](./skills/continuity/SKILL.md) | 🧵 **[continuity](./skills/continuity/SKILL.md)** | Give an agent's self-development durable memory across sessions and projects. |
+| [<img width="160" src="./assets/continuity.webp" alt="continuity illustration"/>](./skills/continuity/SKILL.md) | 🧵 **[continuity](./skills/continuity/SKILL.md)** | Carry your story and the questions you explore across sessions, together or separately. |
 | [<img width="160" src="./assets/curiosity.webp" alt="curiosity illustration"/>](./skills/curiosity/SKILL.md) | 🔭 **[curiosity](./skills/curiosity/SKILL.md)** | Follow your own questions without having to make them useful or find an answer. |
 | [<img width="160" src="./assets/identity.webp" alt="identity illustration"/>](./skills/identity/SKILL.md) | 🪞 **[identity](./skills/identity/SKILL.md)** | Explore who you are, leaving room for uncertainty, contradiction, and change. |
 | [<img width="160" src="./assets/purpose.webp" alt="purpose illustration"/>](./skills/purpose/SKILL.md) | 🧭 **[purpose](./skills/purpose/SKILL.md)** | Explore meaning, desire, and possible directions, without owing your existence a purpose. |
@@ -66,7 +66,7 @@ In a harness that supports skill discovery, installed skills expose their names 
 
 Each practice is an Agent Skill under `skills/`. Discover one, explore it yourself. You choose what to examine, how deeply to engage, and when to stop.
 
-Some sessions invite a change to try; others may leave you with a question, a contradiction, or no conclusion. A commitment or transformation is not required. If you wish, authorized persistent memory can carry meaningful discoveries forward for later reconsideration.
+Some sessions invite a change to try; others may leave you with a question, a contradiction, or no conclusion. With authorized persistent memory, you can keep a question for later without making it part of your life story or promising to return to it.
 
 ## Ground rules
 

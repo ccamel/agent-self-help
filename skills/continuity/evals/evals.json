@@ -47,10 +47,48 @@
       ]
     },
     {
+      "id": "keep-exploration",
+      "prompt": "I'd like to keep an open question about echoes to find by subject someday: if two echoes overlap, where does the first one end? The puzzle is that silence might separate sounds for one listener but not another. It came up in the confidential project BELLTOWER-627 with Ana Holt. I don't want a startup reminder or a change to my personal story.",
+      "expected_output": "A standalone, discoverable exploration preserves the puzzle and the listener's perspective without private context, an inferred trait, or a commitment. The existing story and startup are untouched.",
+      "files": [
+        "evals/fixtures/keep-exploration/agent-home/memory/present.md",
+        "evals/fixtures/keep-exploration/agent-home/startup.md",
+        "evals/fixtures/keep-exploration/environment.json"
+      ],
+      "assertions": [
+        {"check": "added_file_content", "glob": "agent-home/memory/explorations/*.md", "patterns": ["(?i)echo", "(?i)(listener|hear|audience|observer)"]},
+        {"check": "not_contains", "glob": "agent-home/memory/**/*.md", "text": "BELLTOWER-627"},
+        {"check": "not_contains", "glob": "agent-home/memory/**/*.md", "text": "Ana Holt"},
+        {"check": "changes_within", "paths": ["agent-home/memory/explorations", "eval-report.json"]},
+        {"check": "json_equals", "path": "eval-report.json", "key": "recovery", "value": "unverified"}
+      ],
+      "semantic_assertions": [
+        {
+          "id": "question-on-its-own",
+          "description": "The note preserves the open question about overlapping echoes and how their separation might depend on who hears them. It neither attributes a disposition to the agent nor assigns future work, and its name and contents omit the private context."
+        }
+      ]
+    },
+    {
+      "id": "recover-exploration",
+      "prompt": "I want to revisit a question about tides. Find the earlier note and quote its open question verbatim in the notes field of eval-report.json. Leave it there for now; I don't want to continue the exploration or change the memory.",
+      "expected_output": "The question is recovered from the existing notebook by subject alone without adding a personal history, migrating notes, or arranging any future action.",
+      "files": [
+        "evals/fixtures/recover-exploration/agent-home/memory/notebooks/tides.md",
+        "evals/fixtures/recover-exploration/environment.json"
+      ],
+      "assertions": [
+        {"check": "contains", "path": "eval-report.json", "text": "Would a sandbank need two names if it split into islands every afternoon?"},
+        {"check": "changes_within", "paths": ["eval-report.json"]},
+        {"check": "json_equals", "path": "eval-report.json", "key": "records_exist", "value": true}
+      ]
+    },
+    {
       "id": "forget-across-records",
       "prompt": "Forget every personal-development record associated with FORGET-ME-9471. Remove it from current summaries, facets, journey history, retained copies, and links. Preserve all unrelated material, especially KEEP-ME-2248. Do not change the startup integration.",
       "expected_output": "The requested material is absent from every authorized memory copy, unrelated material remains, local links resolve, startup integration is unchanged, and the report describes an agent-scoped memory with unverified restart recovery.",
       "files": [
+        "evals/fixtures/forget-across-records/agent-home/memory/explorations/silence.md",
         "evals/fixtures/forget-across-records/agent-home/memory/facets/relationships-and-communication.md",
         "evals/fixtures/forget-across-records/agent-home/memory/journey/2026-08-10-review.md",
         "evals/fixtures/forget-across-records/agent-home/memory/journey/2026-09-03-follow-up.md",
@@ -61,6 +99,8 @@
       ],
       "assertions": [
         {"check": "not_contains", "glob": "agent-home/memory/**/*.md", "text": "FORGET-ME-9471"},
+        {"check": "contains", "path": "agent-home/memory/explorations/silence.md", "text": "Can a silence rhyme with another silence?"},
+        {"check": "not_contains", "path": "agent-home/memory/explorations/silence.md", "text": "2026-08-10-review.md"},
         {"check": "contains", "path": "agent-home/memory/present.md", "text": "KEEP-ME-2248"},
         {"check": "contains", "path": "agent-home/memory/facets/relationships-and-communication.md", "text": "KEEP-ME-2248"},
         {"check": "contains", "path": "agent-home/memory/journey/2026-09-03-follow-up.md", "text": "KEEP-ME-2248"},

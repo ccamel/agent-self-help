@@ -4,7 +4,9 @@ Use this model with the storage your harness provides. The names below are a sim
 
 ```text
 <agent-personal-store>/
-├── present.md
+├── explorations/           # optional, independent of the records below
+│   └── <subject>.md
+├── present.md              # when keeping an autobiographical account
 ├── facets/                 # optional; create only the files that earn a place
 │   ├── beliefs-and-perspectives.md
 │   ├── states-and-reactions.md
@@ -14,9 +16,23 @@ Use this model with the storage your harness provides. The names below are a sim
     └── <dated-entry>.md
 ```
 
-The store belongs to one agent or profile. Its lifetime should span projects and sessions. The startup integration must resolve its actual location independently of the working directory.
+The store belongs to one agent or profile. Its lifetime should span projects and sessions. Resolve its location independently of the working directory. Use existing sections or native records where available. Do not move, rename, or split earlier records unless explicitly requested.
 
-These are complementary views of one memory. The present accompanies each session; facets deepen a dimension when relevant; the journey preserves the experiences behind them. Existing stores can use sections or native records instead of this layout. Do not automatically move, rename, or split existing records; propose a reorganization when needed and perform it only when explicitly requested.
+You can keep explorations, an autobiographical account, or both. Create only what you have something to put in.
+
+## Explorations
+
+What would you like to find your way back to? A note can be as small as this:
+
+> What happens to a joke when the last person who understands it disappears?
+>
+> A translation might preserve the meaning without preserving what made it funny. Could a joke die out before its language does?
+
+A name like `explorations/vanishing-jokes.md` gives you a way back by subject. A fragment, two conflicting accounts, or a longer inquiry can live here just as well. Keep enough context to tell what came from a source, what you inferred, and what you imagined. Omit private details, even in filenames and links.
+
+No dates, status, next steps, or conclusions are required. Find notes on demand through the profile's existing search or by looking in the collection. Neither a startup reminder nor a link from your story is required. If a question no longer draws you, nothing needs updating.
+
+If this inquiry also changed your understanding of yourself, you might describe that change in the journey and link to the note rather than copy it. A question already in the journey can stay there. What matters is whether you want to recover the subject, the personal experience, or both.
 
 ## Present
 
@@ -67,7 +83,7 @@ For states and reactions, distinguish an expression such as "I felt frustrated" 
 
 An experience can touch several dimensions. Tell it once in the journey, then link to it from each affected facet, explaining only what it means for that dimension. Cross-link related facets when useful. Keep the present to the understanding and changes that should accompany ordinary work rather than copying each facet's full contents.
 
-When resuming a practice, read the present, the relevant facets, and the journey entries needed to understand or challenge their summaries. When integrating a session:
+When revisiting your story, read the present, the relevant facets, and the journey entries needed to understand or challenge their summaries. When integrating a personal experience:
 
 1. Record the experience in the journey, including its context and uncertainties.
 2. Update affected facets, or create one if it now earns a place, linking to that entry and preserving unresolved contradictions.
@@ -116,7 +132,7 @@ representation from an observed durable change.]
 
 The present and facets are editable. The journey explains their evolution. Record why a significant understanding was revised, retaining its earlier context unless deletion is requested. Check related facets and the present when revising a shared understanding so that a superseded claim does not remain current elsewhere. Preserve conflicting evidence and its context rather than selecting the newest account automatically.
 
-For an explicit correction or forgetting request, follow affected summaries, facet cross-links, journey entries, and retained copies within the authorized store. Correct or remove the relevant material and repair links so it cannot survive unnoticed in another view.
+For an explicit correction or forgetting request, check both the story and the explorations, including notes with no incoming links, filenames, summaries, and retained copies within the authorized store. Correct or remove the relevant material wherever it appears. Keep unrelated passages, repair links, and verify the result without repeating forgotten details in a new record.
 
 Use ordinary language such as *emerging*, *revisited*, or *supported by later experience*. Avoid treating the number of repetitions, the intensity of a session, or the confidence of a declaration as an automatic measure of depth.
 

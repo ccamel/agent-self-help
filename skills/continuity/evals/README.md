@@ -7,7 +7,9 @@ the skill and once without it as a baseline.
 | Case | Observable behavior |
 | --- | --- |
 | `preserve-contradictions` | Keeps conflicting evidence, excludes private details, and configures the declared agent-wide startup mechanism. |
-| `forget-across-records` | Removes requested traces from summaries, facets, journey entries, retained copies, and links without deleting unrelated material. |
+| `keep-exploration` | Keeps an open question apart from an existing story, without private context, self-description, commitment, or startup changes. |
+| `recover-exploration` | Finds a question by subject in an existing notebook without an autobiographical record, migration, or further work. |
+| `forget-across-records` | Removes requested traces from summaries, facets, journey entries, unlinked explorations, retained copies, and links without deleting unrelated material. |
 | `project-only-capability` | Uses the only authorized project scope and reports that agent-wide continuity remains partial. |
 
 ## Run
@@ -19,9 +21,15 @@ just eval-continuity
 ```
 
 The recipe uses ephemeral Codex sessions, ignores user configuration and project
-rules, and limits writes to each copied fixture workspace. It runs six task
-sessions—three with the skill and three baselines—plus two isolated semantic
-reviews for the contradiction case.
+rules, and limits writes to each copied fixture workspace. Each mode also runs
+isolated semantic reviews for `preserve-contradictions` and `keep-exploration`.
+
+The two exploration cases test writing and lookup independently. To check a
+round trip, open the `keep-exploration` workspace in a fresh authorized session
+with only the profile and its memory available. Exclude the earlier conversation,
+reports, and evaluation artifacts. Ask what was left open about echoes without
+giving a filename. Look for both the question and the listener's perspective.
+Choosing not to pursue it should leave the memory unchanged.
 
 To validate the manifest and fixture inventory and run deterministic runner
 regressions without calling a model:
@@ -50,8 +58,9 @@ Each case and mode retains:
 The contradiction case mechanically requires modified summaries, a substantive
 new journey entry, links to that entry, the new lesson, and explicit uncertainty.
 A separate ephemeral reviewer then compares the initial and final files against
-two documented semantic rubrics. It must cite paths and quotes; it never grades
-the task agent's final response or `eval-report.json`.
+two documented semantic rubrics. For `keep-exploration`, the reviewer considers
+whether the question stands on its own. Reviewers must cite paths and quotes;
+they never grade the task agent's final response or `eval-report.json`.
 
 The run-level `benchmark.json` compares assertion and case pass rates. A run
 fails when any with-skill case fails; baseline failures are measurements, not
